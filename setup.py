@@ -24,6 +24,7 @@ setup(
     },
     entry_points={
         'console_scripts': [
+            'dashboard = fossbot_interface.dashboard:main',
             'click_control = fossbot_interface.click_control:main'
         ],
     },
